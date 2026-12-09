@@ -31,8 +31,8 @@ evidence-expiry, debrief-ledger, retro (writes lessons.md), competitor-brief (wi
 bid-council (decisions only), interview-rehearsal, site-constraints-map, suite-check (Playwright plus axe), safe-install (the twelve checks), verification-gate, premortem, receiving-review, bid-workflow.
 
 ## Install
-- **Claude Code:** copy the folders into `~/.claude/skills/` (personal) or a project's `.claude/skills/`.
-- **Claude app / Cowork:** run `skills/package.sh`, then upload each zip from `skills/dist/` under Settings > Capabilities > Skills. For the five upgraded skills, replace your existing copies so the old and new versions don't both trigger.
+- **Claude Code:** already installed for this repo (`.claude/skills/`); for other projects copy the folders into `~/.claude/skills/` or that project's `.claude/skills/`.
+- **Claude app / Cowork:** run `.claude/skills/package.sh`, then upload each zip from `.claude/skills/dist/` under Settings > Capabilities > Skills. For the five upgraded skills, replace your existing copies so the old and new versions don't both trigger.
 - Scripts need Python 3 with `python-docx`; the intake first read needs `pip install 'markitdown[all]'` (Docling optional for scans and complex tables).
 
 ## Not skills: actions from the report
