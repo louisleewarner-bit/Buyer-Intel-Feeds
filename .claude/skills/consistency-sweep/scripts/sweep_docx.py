@@ -13,7 +13,7 @@ try:
 except ImportError:
     sys.exit("python-docx needed: pip install python-docx")
 
-PLACEHOLDER = re.compile(r"\[\s*\]|\[(?:TBC|TBA|TBD|OPEN|CONFIRM|INSERT|NAME|X+|\?+)[^\]]*\]|\bX{3,}\b|<\s*insert[^>]*>|\binsert (?:name|figure|date|here)\b|lorem ipsum|\bTBC\b|\?\?\?", re.I)
+PLACEHOLDER = re.compile(r"\[\s*\]|\[[A-Z][A-Z0-9 _/&-]{2,}\]|\[(?:TBC|TBA|TBD|OPEN|CONFIRM|INSERT|NAME|X+|\?+)[^\]]*\]|\bX{3,}\b|<\s*insert[^>]*>|\binsert (?:name|figure|date|here)\b|lorem ipsum|\bTBC\b|\?\?\?", re.I)
 RESIDUE = re.compile(r"\bas an ai\b|\bas a language model\b|here(?:'s| is) (?:a|an|the) (?:draft|revised|updated|response|answer)|\bcertainly[!,]|\bi hope this helps\b|\bword count\s*[:=]|\blet me know if\b|\bsure[!,] here\b|\bin this response,? i\b|\bfeel free to\b", re.I)
 US = {"organize": "organise", "organization": "organisation", "center": "centre", "color": "colour", "analyze": "analyse",
       "catalog": "catalogue", "fulfill": "fulfil", "modeling": "modelling", "labor": "labour", "behavior": "behaviour",
