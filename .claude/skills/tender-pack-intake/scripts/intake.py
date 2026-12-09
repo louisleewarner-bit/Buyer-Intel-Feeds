@@ -199,7 +199,7 @@ def main():
             mdp = md_dir / (p.name + ".md")
             if mdp.exists():
                 for i, line in enumerate(mdp.read_text(errors="ignore").splitlines(), 1):
-                    if AI_PATTERN.search(line) and not any(h["file"] == r["new_name"] and h["line"] == i for h in ai_hits):
+                    if AI_PATTERN.search(line) and not any(h["file"] == r["new_name"] and h["text"].lstrip("# ") == line.strip().lstrip("# ")[:300] for h in ai_hits):
                         ai_hits.append({"file": r["new_name"] + " (md)", "line": i, "text": line.strip()[:300]})
 
     with (intake / f"inventory-{today}.csv").open("w", newline="", encoding="utf8") as fh:
